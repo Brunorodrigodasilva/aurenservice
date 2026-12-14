@@ -1,36 +1,43 @@
-# aurenservice# AurenService
+# AurenService
 
-### Conectando pessoas a profissionais. Simplificando serviços.
+\<p align="center">   \<strong>Conectando pessoas a profissionais. Simplificando serviços.\</strong> \</p>
 
-O **AurenService** é uma plataforma digital desenvolvida para aproximar clientes e prestadores de serviços, tornando a contratação, a comunicação e o acompanhamento de serviços mais simples, acessíveis e organizados.
+\<p align="center">   Plataforma digital para conectar clientes e prestadores de serviços. \</p>
 
-O projeto nasceu com o objetivo de resolver dificuldades reais enfrentadas por consumidores e profissionais autônomos, oferecendo uma experiência digital prática e intuitiva.
+---
 
 ## Sobre o projeto
 
-AurenService é um projeto de tecnologia que busca modernizar a maneira como as pessoas encontram, contratam e acompanham serviços.
+O **AurenService** é uma plataforma tecnológica criada para aproximar clientes e prestadores de serviços, simplificando a busca por profissionais, a comunicação, a contratação e o acompanhamento de serviços.
 
-A proposta é construir um ecossistema que beneficie tanto quem precisa de um serviço quanto quem deseja oferecer seu trabalho.
+O projeto busca solucionar problemas reais enfrentados por consumidores e profissionais autônomos, oferecendo uma experiência digital prática, intuitiva e acessível.
+
+## Nossa proposta
+
+Construir um ecossistema digital que gere oportunidades para profissionais, facilite a vida dos consumidores e contribua para a modernização do mercado de prestação de serviços.
 
 ## Funcionalidades
 
 ### Para clientes
+
 - Busca de profissionais por categorias.
-- Visualização de perfis profissionais.
-- Avaliações e favoritos.
+- Visualização de perfis e avaliações.
+- Sistema de favoritos.
 - Comunicação por chat.
 - Solicitação e acompanhamento de orçamentos.
 - Acompanhamento de serviços.
 - Feed e stories de profissionais.
 
 ### Para prestadores de serviços
+
 - Cadastro e gerenciamento de perfil.
 - Configuração de disponibilidade e horários.
-- Divulgação de trabalhos.
+- Divulgação de trabalhos e serviços.
 - Gerenciamento de solicitações.
 - Controle de ganhos e comissões.
 - Comunicação com clientes.
-- Acompanhamento de desempenho.
+- Painel de desempenho.
+- Gerenciamento de calendário.
 
 ## Tecnologias utilizadas
 
@@ -43,56 +50,70 @@ A proposta é construir um ecossistema que beneficie tanto quem precisa de um se
 
 ## Como executar o projeto
 
-### 1. Pré-requisitos
+### Pré-requisitos
 
-- Node.js instalado.
-- npm instalado.
-- Git instalado.
+- Node.js
+- npm
+- Git
 
-### 2. Clonar o repositório
-
-```bash
-git clone COLOQUE_AQUI_A_URL_DO_REPOSITORIO
-```
-
-### 3. Entrar na pasta
+### 1. Clonar o repositório
 
 ```bash
-cd NOME_DA_PASTA
+git clone https://github.com/Brunorodrigodasilva/aurenservice.git
 ```
 
-### 4. Instalar dependências
+### 2. Acessar a pasta
+
+```bash
+cd aurenservice
+```
+
+### 3. Instalar as dependências
 
 ```bash
 npm install
 ```
 
-### 5. Executar o projeto
+### 4. Iniciar o ambiente de desenvolvimento
 
 ```bash
 npm run dev
 ```
 
-O Vite exibirá um endereço local para abrir o aplicativo no navegador.
+O Vite disponibilizará um endereço local para acessar a aplicação pelo navegador.
 
-### 6. Gerar versão de produção
+### 5. Gerar a versão de produção
 
 ```bash
 npm run build
 ```
 
-## Objetivo e visão
+## Visão de futuro
 
-O AurenService tem como objetivo ampliar o acesso a serviços, gerar oportunidades para profissionais e facilitar a vida dos consumidores.
+O AurenService possui uma visão de expansão contínua, com possibilidades de:
 
-A visão do projeto é crescer por meio da expansão de categorias, idiomas, funcionalidades e alcance geográfico, contribuindo para a digitalização de serviços e pequenos negócios.
+- Ampliação das categorias profissionais.
+- Suporte a novos idiomas.
+- Expansão para diferentes regiões e mercados.
+- Integração com sistemas de pagamento.
+- Evolução da infraestrutura e segurança.
+- Novas ferramentas para clientes e profissionais.
 
 ## Status do projeto
 
-**Versão:** V1 — Protótipo de frontend.
+**Versão atual: V1 — Protótipo de frontend.**
 
-O projeto está em desenvolvimento contínuo, com futuras etapas voltadas à integração de backend, segurança, pagamentos e expansão da plataforma.
+O projeto está em evolução, com etapas futuras de integração de backend, infraestrutura, segurança e funcionalidades comerciais.
+
+## Repositório
+
+Código-fonte disponível em:
+
+[https://github.com/Brunorodrigodasilva/aurenservice](https://github.com/Brunorodrigodasilva/aurenservice)
 
 ---
 
-**AurenService — Tecnologia conectando oportunidades.**
+\<p align="center">
+&#x20; \<strong>AurenService\</strong>\<br>
+&#x20; Tecnologia conectando oportunidades.
+\</p>
